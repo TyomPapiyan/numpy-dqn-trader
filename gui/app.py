@@ -114,7 +114,7 @@ from tkinter import filedialog
 
 import ttkbootstrap as tb
 from ttkbootstrap.constants import *
-from ttkbootstrap.scrolled import ScrolledText
+from ttkbootstrap.widgets.scrolled import ScrolledText
 
 import matplotlib
 matplotlib.use("TkAgg")
