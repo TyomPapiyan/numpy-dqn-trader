@@ -4,7 +4,6 @@ __pycache__/
 *.so
 .Python
 venv/
-ENV/
 .venv/
 .env
 .env.local
