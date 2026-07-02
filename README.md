@@ -31,7 +31,7 @@
 ## 📁 Project Structure
 
 ```
-trading-agent-numpy/
+numpy-dqn-trader/
 ├── gui/
 │   └── app.py                 # Desktop GUI (tkinter + ttkbootstrap), RU/EN
 │
