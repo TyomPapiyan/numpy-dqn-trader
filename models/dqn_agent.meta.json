@@ -1,0 +1,29 @@
+{
+  "architecture_version": "dueling_v1",
+  "input_dim": 143,
+  "hidden_dims": [
+    128,
+    64
+  ],
+  "output_dim": 5,
+  "params": [
+    "W1",
+    "b1",
+    "W2",
+    "b2",
+    "Wv",
+    "bv",
+    "Wa",
+    "ba"
+  ],
+  "ticker": "AAPL",
+  "start": "2015-01-01",
+  "end": "2016-02-11",
+  "window_size": 10,
+  "test_ratio": 0.2,
+  "episodes_trained": 50,
+  "n_seeds_tried": 1,
+  "max_short_frac": 0.0,
+  "margin_call_frac": 0.1,
+  "seed": 42
+}

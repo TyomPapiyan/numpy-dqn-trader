@@ -1,0 +1,79 @@
+{
+  "architecture_version": "dueling_v1",
+  "input_dim": 143,
+  "hidden_dims": [
+    128,
+    64
+  ],
+  "output_dim": 5,
+  "params": [
+    "W1",
+    "b1",
+    "W2",
+    "b2",
+    "Wv",
+    "bv",
+    "Wa",
+    "ba"
+  ],
+  "data": {
+    "ticker": "AAPL",
+    "start": "2015-01-01",
+    "end": null,
+    "test_ratio": 0.2,
+    "use_cache": true,
+    "cache_max_age_days": 1.0,
+    "benchmark": "SPY"
+  },
+  "env": {
+    "window_size": 10,
+    "initial_balance": 10000.0,
+    "transaction_cost": 0.001,
+    "overtrading_penalty": 0.0005,
+    "sharpe_window": 20,
+    "slippage_base": 0.0005,
+    "slippage_vol_mult": 2.0,
+    "volatility_col_idx": null,
+    "reward_weight_step": 1.0,
+    "reward_weight_sharpe": 0.3,
+    "reward_weight_terminal": 1.0,
+    "max_short_frac": 1.0,
+    "max_long_frac": 1.0,
+    "n_levels": 5,
+    "margin_call_frac": 0.1,
+    "margin_call_penalty": 1.0
+  },
+  "agent": {
+    "lr": 0.001,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay": 0.995,
+    "buffer_capacity": 50000,
+    "batch_size": 64,
+    "target_update_every": 200,
+    "per_alpha": 0.6,
+    "per_beta_start": 0.4,
+    "per_beta_frames": 100000,
+    "grad_clip_norm": 5.0,
+    "use_soft_update": false,
+    "soft_tau": 0.005,
+    "exploration_mode": "epsilon_greedy",
+    "softmax_temperature": 1.0
+  },
+  "train": {
+    "episodes": 5,
+    "n_seeds": 1,
+    "base_seed": 42,
+    "save_path": "models/dqn_agent.npz",
+    "log_path": "training/training_log.csv",
+    "plot_path": "training/training_progress.png"
+  },
+  "ensemble": {
+    "save_all_seeds": true,
+    "build_ensemble": true,
+    "ensemble_weighting": "net_worth",
+    "ensemble_manifest_path": null
+  },
+  "seed": 42
+}

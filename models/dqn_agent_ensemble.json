@@ -1,0 +1,8 @@
+{
+  "members": [
+    {
+      "path": "models/dqn_agent_seed42.npz",
+      "weight": 1.0
+    }
+  ]
+}
